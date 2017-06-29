@@ -1,1 +1,1 @@
-Welcome to the vgx wiki!
+Welcome to the vic lib wiki!
